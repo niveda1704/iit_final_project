@@ -1,6 +1,6 @@
 # Swiggy Cuisine Performance Diagnostic — SQL, Spreadsheet & Tableau
 
-**Author**: Niveda  
+ 
 **Project Scope**: End-to-End Category Diagnostic & Revenue Reconciliation  
 
 ---
@@ -107,21 +107,6 @@ To rebuild the workbook via Python:
 ```bash
 python build_excel.py
 ```
-
----
-
-## Executive Data Story & Strategic Recommendations
-
-I have documented the full data story and category management recommendations in **[DATA_STORY.md](file:///d:/project_iit/DATA_STORY.md)**.
-
-### Summary Highlights:
-- **Above Target**: North Indian (+20.17%), South Indian (+26.83%), Italian (+47.35%).
-- **Below Target - Watch List**: Chinese (-8.69%), Fast Food (-8.13%).
-- **Below Target - Critical Deficit**: Desserts (-21.22%).
-- **Recommendation 1 (Chinese)**: Expand partner restaurant onboarding in underperforming cities like Delhi to capture demand and close the ₹12,160 shortfall.
-- **Recommendation 2 (Desserts)**: Perform operational audits on quiet merchants like `Sweet Tooth Bakery` (only 5 orders) and launch dessert combo add-on prompts to capitalize on Desserts' high AOV (₹1,514.92).
-
----
 
 ## AI-Assisted Prompting Log
 
