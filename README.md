@@ -19,7 +19,7 @@ During the H1 2026 diagnostic window (Jan–Jun 2026), the platform generated **
 - **1 Is in Critical Shortfall**: Desserts (behind by 21.22%).
 
 --
-live link: https://public.tableau.com/authoring/nivedasreeiitproject/Sheet1#1
+Live URL: https://public.tableau.com/views/nivedasreeiitproject/Sheet1
 ---
 
 ## Repository Structure
