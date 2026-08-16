@@ -18,13 +18,7 @@ During the H1 2026 diagnostic window (Jan–Jun 2026), the platform generated **
 - **2 Are on Watch List**: Chinese and Fast Food (within 15% of target).
 - **1 Is in Critical Shortfall**: Desserts (behind by 21.22%).
 
----
-
-## Live Tableau Public Dashboard
-
-🔗 **Live Tableau Public Dashboard Link**: [Swiggy Cuisine Performance Diagnostic Dashboard on Tableau Public](https://public.tableau.com/authoring/nivedasreeiitproject/Sheet1#1)
-
-*(Connected directly to `monthly_cuisine_revenue.csv`, featuring a monthly trend line, target-coded cuisine bar chart, 4 key KPI cards, and cross-worksheet filters).*
+--
 
 ---
 
